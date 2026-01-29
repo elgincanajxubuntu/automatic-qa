@@ -1,0 +1,13 @@
+{
+  "name": "qa-automation-tests",
+  "version": "1.0.0",
+  "description": "My Automation Portfolio",
+  "main": "index.js",
+  "scripts": {
+    "test:login": "npx playwright test login.spec.js --headed",
+    "test:reg": "npx playwright test register_new_user.spec.js --headed",
+    "test:fail": "npx playwright test mock_fail.spec.js --headed",
+    "test:full": "npx playwright test --headed"
+  },
+  "license": "ISC"
+}
